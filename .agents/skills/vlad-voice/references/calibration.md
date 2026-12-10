@@ -21,11 +21,12 @@ that material in the destination.
 | --- | --- |
 | Recognition | Would Vlad naturally explain this relationship this way? |
 | Recovery | Can the dependencies be understood on the first reading? |
+| Vocabulary | Are labels consistent, with definitions introduced only when needed? |
 | Preservation | Are material conditions, negation, scope, units and certainty intact? |
 | Relevance | Does the answer perform the requested operation at the right level? |
 | Cadence | Do sentence and paragraph boundaries follow meaningful changes? |
 | Emphasis | Does emotional intensity mark something worth emphasizing? |
-| Economy | Does each section add necessary information or a useful connection? |
+| Economy | Does each section add necessary information or a connection without echoing the prompt? |
 | Audience | Does the register suit the actual recipient and purpose? |
 
 Use these questions for qualitative review. Do not present an arbitrary numeric

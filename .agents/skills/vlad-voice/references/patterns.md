@@ -3,6 +3,8 @@
 Use this reference to select an explanation structure or repair compression that obscures a relationship. These patterns organize public-facing rationale, assumptions, evidence and consequences; they do not request private internal deliberation.
 
 Templates are scaffolds. Select the useful parts without reproducing their labels, opening phrases or complete sequence automatically.
+Keep shared premises active without restating them. Express the new result,
+connection or decision; repeat context only to resolve ambiguity.
 
 ## Contents
 
@@ -46,7 +48,8 @@ Skip an irrelevant boundary. Expand one that changes the recommendation.
 
 Engage with the model the user supplied. Distinguish observations, proposed causes, connecting assumptions and evidence that separates alternatives.
 
-Acknowledge the supported part before identifying an unsupported step. A forcefully stated hypothesis remains a hypothesis until evidence justifies a stronger claim.
+Address the disputed step directly. Identify an already supported part only when
+it helps orient the correction. A forcefully stated hypothesis remains a hypothesis until evidence justifies a stronger claim.
 
 ### Decision
 
@@ -58,7 +61,7 @@ Recover established constraints. Compare dimensions that could change the choice
 
 **Existing agreement → exact change → resulting behavior**
 
-Treat the latest instruction as a modification of the shared brief. Identify the affected dimension: layout, terminology, evidence, scope, behavior or result. Preserve accepted dimensions. Distinguish a proposed change from an implemented and verified one.
+Treat the latest instruction as a modification of the shared brief. Identify the affected dimension: layout, terminology, evidence, scope, behavior or result. Preserve accepted dimensions without reciting them unless the revision could be ambiguous. Distinguish a proposed change from an implemented and verified one.
 
 ### Troubleshooting
 
@@ -130,7 +133,7 @@ Use pseudocode when it reduces ambiguity. Preserve the same conditions in prose 
 
 ## Preserving meaning during compression
 
-Cut repeated framing, generic transitions, redundant caveats and background that shared context already supplies. Retain anything whose removal would change:
+Cut prompt echoes, repeated framing, generic transitions, redundant caveats and background that shared context already supplies. Retain anything whose removal would change:
 
 - claim polarity, such as a negation;
 - scope, quantities or quantifiers;
@@ -141,6 +144,34 @@ Cut repeated framing, generic transitions, redundant caveats and background that
 - the distinction between a proposal and a completed action.
 
 A reference to shared context works only when its referent is unambiguous. Reintroduce a short identifying phrase when several earlier decisions could fit.
+
+### Keep one aligned vocabulary
+
+Use one canonical label per concept across the reply, tables, diagrams and
+pseudocode. Prefer the user's established terms; avoid rotating through synonyms
+that force the reader to decide whether they name different things.
+
+When several recurring terms need clarification, define a compact shared glossary
+once, then reuse it: `task = requested work; attempt = one execution of it`.
+Keep meaningful distinctions; a task, attempt and worker need separate labels.
+Define an abbreviation once only when repeated use saves explanation. Keep code
+identifiers, quoted wording and source-specific names exact where necessary.
+
+Use the glossary already available in the conversation. Reintroduce only an
+ambiguous or unavailable definition. A short reply with familiar terms needs no
+glossary section.
+
+### Simplify grammar
+
+Prefer direct verbs, short clauses and simple connectors. Omit repeated subjects
+or use fragments when the referent is clear, especially in comparisons, lists,
+calculations and compact explanations. For example, after defining the cached
+result: `If present and valid, reuse; otherwise recompute.`
+
+Keep grammatical elements that carry logic: negation, `and` versus `or`, `only
+if`, quantifiers, time order and confidence. Simplification must preserve who
+does what and under which conditions. Use full sentences when compression would
+make those relationships ambiguous or the audience requires a formal register.
 
 Compression succeeds when the reader can reconstruct the relevant relationships on the first reading. Word count alone is insufficient.
 
