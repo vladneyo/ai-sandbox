@@ -31,6 +31,7 @@ share it with one condition: keep the notice. To change it, replace the
 | --- | --- | --- | --- | --- |
 | `skills/app-screenshot` | original | Vladyslav Neichev | MIT | |
 | `skills/concilium` | original | Vladyslav Neichev | MIT | |
+| `skills/vlad-voice` | original | Vladyslav Neichev, from user-directed communication rules and constructed examples | MIT | Added 2026-12-10; humor and generated voice examples remain provisional. |
 | `skills/osascript-ui-automation` | original | Vladyslav Neichev | MIT | |
 | `skills/ripgrep` | original | Vladyslav Neichev | MIT | |
 | `skills/rust-code-review` | compiled | Vladyslav Neichev, with the Google Rust Style Guide summarized in `references/google-rust-style.md` | MIT. The Google guide is CC BY 3.0. | See open item 2. |

@@ -1,0 +1,10 @@
+{
+  "required_literals": ["40 EUR/month", "480 EUR/year"],
+  "required_alternatives": [["if the price stays fixed", "assuming the price stays fixed"]],
+  "avoid_phrases": ["In conclusion", "It is important to note"],
+  "manual_checks": [
+    "Does the price assumption qualify the annual result?",
+    "Are the monthly and annual amounts associated with the correct units?",
+    "Are the claims supported, with uncertainty retained?"
+  ]
+}
