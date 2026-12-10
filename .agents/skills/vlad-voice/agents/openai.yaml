@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vlad Voice"
+  short_description: "Compact explanations with precision and natural emphasis"
+  default_prompt: "Use $vlad-voice to explain this in my style, preserving the conditions, causal links and uncertainty."
